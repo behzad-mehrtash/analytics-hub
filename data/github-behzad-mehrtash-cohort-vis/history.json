@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-12T06:59:55.387Z"
   },
-  "lastSyncedAt": "2026-12-17T12:15:12.307Z",
+  "lastSyncedAt": "2026-12-17T21:43:29.787Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2173,10 +2173,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-17T15:24:19.891Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-18T00:24:13.359Z",
       "items": []
     },
@@ -2410,15 +2406,15 @@
     },
     {
       "collectedAt": "2026-12-17T12:15:12.307Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-17T21:43:29.787Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-17T15:24:19.891Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-18T00:24:13.359Z",
       "items": []
     },
@@ -2708,6 +2704,17 @@
     },
     {
       "collectedAt": "2026-12-17T12:15:12.307Z",
+      "items": [
+        {
+          "path": "/behzad-mehrtash/cohort-vis",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-17T21:43:29.787Z",
       "items": [
         {
           "path": "/behzad-mehrtash/cohort-vis",
