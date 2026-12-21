@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-12T06:59:55.387Z"
   },
-  "lastSyncedAt": "2026-12-21T03:42:12.074Z",
+  "lastSyncedAt": "2026-12-21T14:01:22.951Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -591,6 +591,10 @@
       "2026-12-19": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-20": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "views": {
@@ -1163,6 +1167,10 @@
         "uniques": 0
       },
       "2026-12-19": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-20": {
         "count": 0,
         "uniques": 0
       }
@@ -2229,10 +2237,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-22T23:07:44.960Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-23T05:21:26.309Z",
       "items": []
     },
@@ -2466,15 +2470,15 @@
     },
     {
       "collectedAt": "2026-12-21T03:42:12.074Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-21T14:01:22.951Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-22T23:07:44.960Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-23T05:21:26.309Z",
       "items": []
     },
@@ -2862,6 +2866,17 @@
     },
     {
       "collectedAt": "2026-12-21T03:42:12.074Z",
+      "items": [
+        {
+          "path": "/behzad-mehrtash/cohort-vis",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-21T14:01:22.951Z",
       "items": [
         {
           "path": "/behzad-mehrtash/cohort-vis",
